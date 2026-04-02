@@ -1,0 +1,249 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/questasim64_10.7c/examples
+T_opt
+!s110 1775124319
+VIiBTP]j?44BZ9Lg>o?kdj0
+04 12 4 work decode_cycle fast 0
+=1-38f3abb0891b-69ce3f5f-2ca-4e64
+Z1 o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+Z3 OL;O;10.7c;67
+R0
+T_opt1
+!s110 1775124560
+V6;z6^;k30bX2?Vi0?Dk3c2
+04 15 4 work tb_decode_cycle fast 0
+=1-38f3abb0891b-69ce4050-98-464
+R1
+R2
+n@_opt1
+R3
+R0
+T_opt2
+!s110 1775124620
+VOodR8an_bS^BUzWV2LZQl2
+04 18 4 work tb_writeback_cycle fast 0
+=1-38f3abb0891b-69ce408c-255-5624
+R1
+R2
+n@_opt2
+R3
+valu_decoder
+Z4 !s110 1775124412
+!i10b 1
+!s100 MUBOQ>oCOQQc^7;HlE@b22
+I_YJ[2CQn<9U5[6kO78]DK3
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 dC:/Users/LENOVO/Downloads/KTMT
+w1775123922
+8C:/Users/LENOVO/Downloads/KTMT/rtl/alu_decoder.v
+FC:/Users/LENOVO/Downloads/KTMT/rtl/alu_decoder.v
+L0 1
+Z7 OL;L;10.7c;67
+r1
+!s85 0
+31
+Z8 !s108 1775124412.000000
+!s107 C:/Users/LENOVO/Downloads/KTMT/rtl/alu_decoder.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/LENOVO/Downloads/KTMT/rtl/alu_decoder.v|
+!i113 0
+Z9 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vcontrol_unit
+R4
+!i10b 1
+!s100 KZGSP1Rhe2Dd`XENF9cdG2
+IST?Xmn@W5JehRz5C<fPJ]3
+R5
+R6
+w1775124268
+8C:/Users/LENOVO/Downloads/KTMT/rtl/control_unit.v
+FC:/Users/LENOVO/Downloads/KTMT/rtl/control_unit.v
+L0 1
+R7
+r1
+!s85 0
+31
+!s108 1775124411.000000
+!s107 C:/Users/LENOVO/Downloads/KTMT/rtl/control_unit.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/LENOVO/Downloads/KTMT/rtl/control_unit.v|
+!i113 0
+R9
+R2
+vdecode_cycle
+R4
+!i10b 1
+!s100 _mceTA_C0gfP7e30A<?Dm0
+I;g:N<UJKo]5f>F:6zg2g[3
+R5
+R6
+w1775124400
+8C:/Users/LENOVO/Downloads/KTMT/rtl/id_stage.v
+FC:/Users/LENOVO/Downloads/KTMT/rtl/id_stage.v
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/Users/LENOVO/Downloads/KTMT/rtl/id_stage.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/LENOVO/Downloads/KTMT/rtl/id_stage.v|
+!i113 0
+R9
+R2
+vextend
+R4
+!i10b 1
+!s100 zb80SBcFGgK>j>CkJSlfT0
+IePmmcLhAA;f6bd?o[51>[1
+R5
+R6
+w1775123288
+8C:/Users/LENOVO/Downloads/KTMT/rtl/extend.v
+FC:/Users/LENOVO/Downloads/KTMT/rtl/extend.v
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/Users/LENOVO/Downloads/KTMT/rtl/extend.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/LENOVO/Downloads/KTMT/rtl/extend.v|
+!i113 0
+R9
+R2
+vmain_decoder
+R4
+!i10b 1
+!s100 Na4f2XEVEWGFPnk:5<W1J2
+I]aIdoB5J5[E6emc_KeBbJ3
+R5
+R6
+w1775123899
+8C:/Users/LENOVO/Downloads/KTMT/rtl/main_decoder.v
+FC:/Users/LENOVO/Downloads/KTMT/rtl/main_decoder.v
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/Users/LENOVO/Downloads/KTMT/rtl/main_decoder.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/LENOVO/Downloads/KTMT/rtl/main_decoder.v|
+!i113 0
+R9
+R2
+vmux_3_1
+R4
+!i10b 1
+!s100 J86:f3GGRAQN@3jYNMNSO2
+I6MMKoGlBmC3TjC9055U2=3
+R5
+R6
+Z10 w1775123269
+Z11 8C:/Users/LENOVO/Downloads/KTMT/rtl/wb_stage.v
+Z12 FC:/Users/LENOVO/Downloads/KTMT/rtl/wb_stage.v
+L0 19
+R7
+r1
+!s85 0
+31
+R8
+Z13 !s107 C:/Users/LENOVO/Downloads/KTMT/rtl/wb_stage.v|
+Z14 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/LENOVO/Downloads/KTMT/rtl/wb_stage.v|
+!i113 0
+R9
+R2
+vregister_file
+R4
+!i10b 1
+!s100 Jj4M_b=B6`fzj7Z;Ae71g0
+I4FRZ^doao]a9fSOhKIz?F0
+R5
+R6
+w1775120876
+8C:/Users/LENOVO/Downloads/KTMT/rtl/register_file.v
+FC:/Users/LENOVO/Downloads/KTMT/rtl/register_file.v
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/Users/LENOVO/Downloads/KTMT/rtl/register_file.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/LENOVO/Downloads/KTMT/rtl/register_file.v|
+!i113 0
+R9
+R2
+vtb_decode_cycle
+R4
+!i10b 1
+!s100 ;DW08E;U?lLC9:bAZ=of?3
+IJWef[YEo:oe59IV_]SAjG0
+R5
+R6
+w1775123467
+8C:/Users/LENOVO/Downloads/KTMT/testbench/tb_id.v
+FC:/Users/LENOVO/Downloads/KTMT/testbench/tb_id.v
+L0 3
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/Users/LENOVO/Downloads/KTMT/testbench/tb_id.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/LENOVO/Downloads/KTMT/testbench/tb_id.v|
+!i113 0
+R9
+R2
+vtb_writeback_cycle
+R4
+!i10b 1
+!s100 hnm^m=>2YP@=Dn]@aScHX2
+IIl_D^l6LHeP0mjf5k_gQ02
+R5
+R6
+w1775123500
+8C:/Users/LENOVO/Downloads/KTMT/testbench/tb_wb.v
+FC:/Users/LENOVO/Downloads/KTMT/testbench/tb_wb.v
+L0 3
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/Users/LENOVO/Downloads/KTMT/testbench/tb_wb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|C:/Users/LENOVO/Downloads/KTMT/testbench/tb_wb.v|
+!i113 0
+R9
+R2
+vwriteback_cycle
+R4
+!i10b 1
+!s100 E1nG>`:]]ADO5f;kE;44=0
+IR2OmVgoScAVJ5YMK2<I;c1
+R5
+R6
+R10
+R11
+R12
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+R13
+R14
+!i113 0
+R9
+R2

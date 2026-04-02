@@ -1,0 +1,58 @@
+C:/Users/LENOVO/Downloads/KTMT/rtl/alu_decoder.v {1 {vlog -work work -vopt -stats=none C:/Users/LENOVO/Downloads/KTMT/rtl/alu_decoder.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module alu_decoder
+
+Top level modules:
+	alu_decoder
+
+} {} {}} C:/Users/LENOVO/Downloads/KTMT/rtl/control_unit.v {1 {vlog -work work -vopt -stats=none C:/Users/LENOVO/Downloads/KTMT/rtl/control_unit.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module control_unit
+
+Top level modules:
+	control_unit
+
+} {} {}} C:/Users/LENOVO/Downloads/KTMT/testbench/tb_id.v {1 {vlog -work work -vopt -stats=none C:/Users/LENOVO/Downloads/KTMT/testbench/tb_id.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module tb_decode_cycle
+
+Top level modules:
+	tb_decode_cycle
+
+} {} {}} C:/Users/LENOVO/Downloads/KTMT/testbench/tb_wb.v {1 {vlog -work work -vopt -stats=none C:/Users/LENOVO/Downloads/KTMT/testbench/tb_wb.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module tb_writeback_cycle
+
+Top level modules:
+	tb_writeback_cycle
+
+} {} {}} C:/Users/LENOVO/Downloads/KTMT/rtl/register_file.v {1 {vlog -work work -vopt -stats=none C:/Users/LENOVO/Downloads/KTMT/rtl/register_file.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module register_file
+
+Top level modules:
+	register_file
+
+} {} {}} C:/Users/LENOVO/Downloads/KTMT/rtl/wb_stage.v {1 {vlog -work work -vopt -stats=none C:/Users/LENOVO/Downloads/KTMT/rtl/wb_stage.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module writeback_cycle
+-- Compiling module mux_3_1
+
+Top level modules:
+	writeback_cycle
+
+} {} {}} C:/Users/LENOVO/Downloads/KTMT/rtl/extend.v {1 {vlog -work work -vopt -stats=none C:/Users/LENOVO/Downloads/KTMT/rtl/extend.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module extend
+
+Top level modules:
+	extend
+
+} {} {}} C:/Users/LENOVO/Downloads/KTMT/rtl/main_decoder.v {1 {vlog -work work -vopt -stats=none C:/Users/LENOVO/Downloads/KTMT/rtl/main_decoder.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module main_decoder
+
+Top level modules:
+	main_decoder
+
+} {} {}}
